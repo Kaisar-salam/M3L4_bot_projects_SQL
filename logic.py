@@ -92,8 +92,13 @@ class DB_Manager:
         else: return None
 
     def get_projects(self, user_id):
-        # Возвращаем колонки в порядке, который ожидает main.py
-        # (project_id, user_id, project_name, description, url, status_id, photo)
+         """
+    Возвращает список всех проектов пользователя.
+    Параметры:
+        user_id (int): ID пользователя
+    Возвращает:
+        list: список проектов
+    """
         sql = 'SELECT project_id, user_id, project_name, description, url, status_id, photo FROM projects WHERE user_id = ?'
         return self.__select_data(sql=sql, data=(user_id,))
 
@@ -154,4 +159,5 @@ WHERE project_name = ?''', data = (project_name,) )
 if __name__ == '__main__':
     manager = DB_Manager(DATABASE)
     manager.create_tables()
+
     manager.default_insert()
