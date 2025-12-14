@@ -35,13 +35,11 @@
 ![Просмотр проектов](screenshots/projects_list.png)  
 ![Добавление навыка](screenshots/add_skill.png)  
 
-> Примечание: добавьте скриншоты работы бота в папку `screenshots/`, чтобы они отображались здесь.
 
 ---
 
 ## 🚀 Как использовать
-
-1. **Склонируй репозиторий:**  
+ **Склонируй репозиторий:**  
 ```bash
 git clone https://github.com/Kaisar-salam/M3L4_bot_projects_SQL.git
 cd M3L4_bot_projects_SQL
